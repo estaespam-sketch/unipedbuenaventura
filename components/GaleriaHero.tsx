@@ -53,6 +53,7 @@ export default function GaleriaHero() {
               src={item.src}
               alt={item.alt ?? ""}
               fill
+              sizes="(min-width: 768px) 384px, 288px"
               className="object-cover saturate-50 brightness-90"
               priority={i === 0}
             />

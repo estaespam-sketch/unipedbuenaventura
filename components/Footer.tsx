@@ -13,6 +13,7 @@ export default function Footer() {
             width={80}
             height={80}
             className="object-contain"
+            style={{ height: "auto" }}
           />
           <p className="font-semibold text-white text-sm leading-snug text-center md:text-left">
             Unidad Pediátrica<br />Integral Buenaventura
