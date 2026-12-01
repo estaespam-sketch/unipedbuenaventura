@@ -30,7 +30,7 @@ export async function GET() {
       model: "openai/gpt-oss-120b",
       messages: [{ role: "user", content: PROMPT }],
       temperature: 0.7,
-      max_tokens: 1500,
+      max_tokens: 2500,
     });
 
     const texto = (completion.choices[0]?.message?.content ?? "[]")
