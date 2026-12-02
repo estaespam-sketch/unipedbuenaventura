@@ -154,10 +154,6 @@ export default function Noticias() {
             ))}
           </div>
         )}
-
-        <p className="text-center text-xs text-slate-400 mt-8 flex items-center justify-center gap-1.5">
-          Contenido generado con IA · Groq · LLaMA 3.3
-        </p>
       </div>
     </section>
   );
