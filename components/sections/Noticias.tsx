@@ -131,7 +131,8 @@ export default function Noticias() {
             Noticias en Pediatría
           </h2>
           <p className="text-slate-500 max-w-xl mx-auto">
-            Tópicos actuales · Pasa el cursor sobre cada tarjeta para previsualizar la fuente
+            Tópicos actuales
+            <span className="hidden md:inline"> · Pasa el cursor sobre cada tarjeta para previsualizar la fuente</span>
           </p>
         </div>
 
